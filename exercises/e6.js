@@ -6,6 +6,9 @@ import { data } from "../data/data";
 
 export function getAsteroidsDiscoveredAfterYear(data, year) {
   // Your code goes here...
+  const asteroids = data.asteroids;
+  const asteroidsFilter = asteroids.filter(asteroids => asteroids.discoveryYear > year);
+  return asteroidsFilter.map(asteroids => asteroids.name);
 }
 
 

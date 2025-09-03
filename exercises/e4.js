@@ -6,6 +6,9 @@ import { data } from "../data/data";
 
 export function getPlanetsWithLowGravity(data) {
   // Your code goes here...
+  const planets = data.planets;
+  const lowGravityPlanets = planets.filter(planets => planets.gravity < 10);
+  return lowGravityPlanets.map(planets => planets.name);
 }
 
 

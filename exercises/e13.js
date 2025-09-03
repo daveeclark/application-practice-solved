@@ -6,6 +6,9 @@ import { data } from "../data/data";
 
 export function getAveragePlanetsTemperature(data) {
   // Your code goes here...
+  return data.planets.reduce((avgTemp, planet) => {
+    return (avgTemp + planet.avgTemp);
+  }, 0) / data.planets.length;
 }
 
 

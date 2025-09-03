@@ -6,6 +6,9 @@ import { data } from "../data/data";
 
 export function getPlanetsWithMassValue(data, number) {
   // Your code goes here...
+  const planets = data.planets;
+  const planetsWithGivenMass = planets.filter(planets => planets.mass.massValue >= number);
+  return planetsWithGivenMass.map(planets => planets.name);  
 }
 
 

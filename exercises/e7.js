@@ -6,6 +6,9 @@ import { data } from "../data/data";
 
 export function getPlanetsNamesWithMoons(data) {
   // Your code goes here...
+  const planets = data.planets;
+  const planetsWithMoons = planets.filter(planets => planets.moons);
+  return planetsWithMoons.map(planets => planets.name);
 }
 
 

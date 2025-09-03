@@ -1,3 +1,4 @@
+import { maxBy } from "./e17";
 /**
  * SPACE DATA EXERCISE 18
  * Return the year with the greatest number of Asteroids discoveries
@@ -7,6 +8,9 @@
 export function getGreatestDiscoveryYear(data) {
   // Your code goes here...
   // feel free to import your `maxBy` or `minBy` methods from previous lessons
+  const asteroids = data.asteroids;
+  const discoveryYears = asteroids.map(asteroid => asteroid.discoveryYear);
+  return maxBy(discoveryYears, year => discoveryYears.filter(y => y === year).length);
 }
 
 // === TEST YOURSELF ===
